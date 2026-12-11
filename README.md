@@ -20,7 +20,7 @@ SHA-256 of the Setup executable expected inside the package:
 
 Setup size: **88,621,779 bytes**.
 
-Always verify the downloaded ZIP and the Setup checksum listed in `SHA256SUMS.txt` before use. The final ZIP checksum will be published with the release asset after the archive's public-facing metadata has been finalized and re-audited.
+Always verify the downloaded ZIP and the Setup checksum listed in `SHA256SUMS.txt` before use. The final corrected public ZIP has size **88,131,693 bytes** and SHA-256 `15c34ab9b21eb2f583ca58523eb438fa213c43221dfe1608853ea415727eb4f2`. This is the corrected candidate checksum; verify the uploaded GitHub asset independently after upload.
 
 ## Important limitations
 
