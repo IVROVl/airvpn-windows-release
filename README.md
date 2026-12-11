@@ -14,17 +14,13 @@ Expected public asset:
 
 `AIR_VPN_0.1.3_PRE_RELEASE_PACKAGE.zip`
 
-SHA-256 of the audited candidate ZIP:
-
-`763d55a65583c9a494d8a264f82004828241ca064d66b4d65ce4a71b6348a55b`
-
-SHA-256 of the Setup executable contained in the ZIP:
+SHA-256 of the Setup executable expected inside the package:
 
 `02ba234b4c1b090a368aa8f49a71d3177928afd1085f69b1f3ef4159203404b0`
 
 Setup size: **88,621,779 bytes**.
 
-Always verify the downloaded ZIP and the Setup checksum listed in `SHA256SUMS.txt` before use.
+Always verify the downloaded ZIP and the Setup checksum listed in `SHA256SUMS.txt` before use. The final ZIP checksum will be published with the release asset after the archive's public-facing metadata has been finalized and re-audited.
 
 ## Important limitations
 
@@ -35,7 +31,7 @@ Always verify the downloaded ZIP and the Setup checksum listed in `SHA256SUMS.tx
 
 ## Source code
 
-This repository distributes release information and binary packages only. Source code is not included here.
+This repository distributes release information and binary packages only. Source code is not included here. The corresponding source repository is maintained separately and is private.
 
 ## Release notes
 
